@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS / agent
+.DS_Store
+.claude/
+
+# Generated HTML/PDF/MD and index.html ARE committed (GitHub Pages serves them
+# statically). assets/ and the original PDF are committed for reproducibility.

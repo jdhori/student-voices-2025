@@ -1,0 +1,4 @@
+Montserrat and Work Sans are licensed under the SIL Open Font License 1.1.
+Montserrat (c) Julieta Ulanovsky. Work Sans (c) Wei Huang / Black[Foundry].
+License: https://openfontlicense.org
+Embedded as base64 woff2 in scripts/fonts.py for offline, CSP-safe rendering.
