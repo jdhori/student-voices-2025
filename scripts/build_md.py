@@ -63,8 +63,10 @@ def main() -> int:
         L += [inline.inline_md(p), ""]
 
     # Table of contents (built from the H2 headings actually emitted below)
+    # Matches the original contents page (begins at Background); the
+    # "What is Student Voices?" intro precedes the contents, as in the original.
     sections = [
-        C.ABOUT["heading"], C.BACKGROUND["heading"], "Key Takeaways",
+        C.BACKGROUND["heading"], "Key Takeaways",
         "Theme Summaries", C.METHODOLOGY["heading"], C.DISCUSSION_GUIDE["heading"],
         C.ACKNOWLEDGEMENTS["heading"], C.BIOS["heading"],
     ]

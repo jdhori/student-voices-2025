@@ -1047,7 +1047,9 @@ PHOTOS = {
 # Table of contents (logical sections of this edition; anchors set by builders)
 # --------------------------------------------------------------------------- #
 TOC = [
-    ("about", "What is Student Voices?"),
+    # Matches the original report's contents page, which begins at Background
+    # (the "What is Student Voices?" intro precedes the contents page, as in the
+    # original, so it is intentionally not listed here).
     ("background", "Background"),
     ("takeaways", "Key Takeaways"),
     ("themes", "Theme Summaries"),

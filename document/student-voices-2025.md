@@ -16,14 +16,13 @@ The four demographic charts on the Methodology page were rebuilt as decorative g
 
 ## Table of Contents
 
-1. [What is Student Voices?](#what-is-student-voices)
-2. [Background](#background)
-3. [Key Takeaways](#key-takeaways)
-4. [Theme Summaries](#theme-summaries)
-5. [Methodology](#methodology)
-6. [Discussion Guide](#discussion-guide)
-7. [Authorship & Acknowledgements](#authorship--acknowledgements)
-8. [Youth Researcher Biographies](#youth-researcher-biographies)
+1. [Background](#background)
+2. [Key Takeaways](#key-takeaways)
+3. [Theme Summaries](#theme-summaries)
+4. [Methodology](#methodology)
+5. [Discussion Guide](#discussion-guide)
+6. [Authorship & Acknowledgements](#authorship--acknowledgements)
+7. [Youth Researcher Biographies](#youth-researcher-biographies)
 
 ## What is Student Voices?
 
